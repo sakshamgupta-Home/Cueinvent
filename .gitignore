@@ -103,8 +103,13 @@ node_modules/
 # maintenance locker
 maintenance_mode_state.txt
 
-# plugin dev directory
-src/backend/InvenTree/plugins/
+# plugin dev directory (ignore ad-hoc local plugins, but keep our committed cuemath plugins)
+src/backend/InvenTree/plugins/*
+!src/backend/InvenTree/plugins/__init__.py
+!src/backend/InvenTree/plugins/cuemath_*.py
+
+# Cuemath local dev virtualenv
+/venv/
 
 # Compiled translation files
 *.mo
